@@ -1,0 +1,20 @@
+{
+  "name": "clickhouse_connect",
+  "package": "clickhouse-connect",
+  "version": "1.0.0",
+  "title": "مكتبة clickhouse_connect — عميل ClickHouse للغة APL",
+  "description": "عميل ClickHouse. كلمات عربية للغة APL تلف حزمة clickhouse_connect.",
+  "entry": "clickhouse_connect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clickhouse-connect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clickhouse_connect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clickhouse_connect"
+}
